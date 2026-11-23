@@ -1,0 +1,26 @@
+[project]
+name = "genai-pract"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Harinath Reddy Yadav", email = "harinathreddyyadav19@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "langchain>=1.5.2",
+    "langchain-community>=0.4.2",
+    "langchain-google-genai>=4.5.2",
+    "langchain-groq>=1.2.1",
+    "langchain-ollama>=1.1.0",
+    "langchain-openai>=1.8.5",
+    "langsmith>=0.16.0",
+    "python-dotenv>=1.2.4",
+]
+
+[project.scripts]
+genai-pract = "genai_pract:main"
+
+[build-system]
+requires = ["uv_build>=0.13.0,<0.14.0"]
+build-backend = "uv_build"
