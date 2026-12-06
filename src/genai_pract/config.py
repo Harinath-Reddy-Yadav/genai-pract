@@ -6,6 +6,8 @@ class Settings(BaseSettings):
 
     GEMINI_API_KEY: SecretStr
     GROQ_API_KEY: SecretStr
+    HF_TOKEN: SecretStr
+    OPENAI_API_KEY: SecretStr
 
 
 settings = Settings()

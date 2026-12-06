@@ -14,3 +14,9 @@ bs4
 pandas
 openpyxl
 langchain-text-splitters
+langchain-huggingface
+sentence-transformers
+chromadb
+langchain-chroma
+faiss-cpu
+wikipedia
