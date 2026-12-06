@@ -6,3 +6,11 @@ python-dotenv
 langchain-google-genai
 langchain-ollama
 langchain-groq
+pydantic-settings
+langchain-core
+pypdf
+langchain-pymupdf-layout
+bs4
+pandas
+openpyxl
+langchain-text-splitters

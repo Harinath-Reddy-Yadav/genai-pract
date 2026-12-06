@@ -1,0 +1,78 @@
+# Generative AI & Retrieval-Augmented Generation (RAG): A Practical Guide
+
+## 1. Introduction to Modern Language Models
+Large Language Models (LLMs) have transformed software engineering by enabling applications to reason over unstructured natural language, synthesize complex information, and automate workflows that previously required rigid rule engines. Built on the Transformer architecture, modern foundation models learn statistical and semantic patterns across massive text corpora during pre-training, followed by instruction tuning and alignment techniques such as Reinforcement Learning from Human Feedback (RLHF) or Direct Preference Optimization (DPO).
+
+Despite their remarkable fluency, standalone LLMs have three well-known operational limitations in enterprise settings:
+1. Knowledge Cutoffs: Pre-trained weights reflect information available only up to a fixed training date.
+2. Hallucinations: When asked about niche, private, or rapidly changing facts, models may generate plausible-sounding but incorrect statements.
+3. Lack of Private Context: General models do not have access to internal company policies, customer tickets, product catalogs, or real-time operational metrics.
+
+To bridge these gaps without retraining expensive model weights, engineering teams rely on Retrieval-Augmented Generation (RAG) and structured tool calling.
+
+---
+
+## 2. How Retrieval-Augmented Generation (RAG) Works
+RAG connects an LLM to external, up-to-date knowledge sources at query time. Rather than expecting the model to memorize every fact, a RAG pipeline retrieves the most relevant snippets from an indexed document store and supplies them inside the prompt context.
+
+A production RAG system consists of two primary pipelines:
+
+### 2.1 The Ingestion (Indexing) Pipeline
+The ingestion pipeline prepares raw files for fast semantic search:
+- Document Loading: Specialized loaders extract raw text and metadata from heterogeneous formats such as `.txt`, `.csv`, `.pdf`, `.docx`, HTML pages, and Notion or Confluence exports.
+- Normalization and Cleaning: Unnecessary headers, footers, duplicate whitespace, and broken line wraps are cleaned while preserving structural cues like section titles and table boundaries.
+- Chunking (Text Splitting): Long documents exceed embedding model limits and dilute semantic focus. Splitters break text into manageable chunks—commonly 500 to 1,200 characters (or 200 to 500 tokens)—with a 10% to 20% overlap so sentences straddling a boundary retain context.
+- Embedding Generation: Each chunk is mapped into a dense floating-point vector using an embedding model. Texts with similar meaning land close together in vector space.
+- Vector Storage: Vectors, original chunk text, and metadata (source filename, page number, creation date, author) are persisted in a vector database such as FAISS, Chroma, Qdrant, Pinecone, or pgvector.
+
+### 2.2 The Retrieval and Generation Pipeline
+When a user submits a question:
+1. Query Embedding: The user query is converted into a vector using the same embedding model used during ingestion.
+2. Similarity Search: The vector store finds the top-k closest chunks using cosine similarity, dot product, or Euclidean distance.
+3. Hybrid Search & Reranking: Many production systems combine dense vector search with sparse keyword search (BM25) to catch exact product codes or acronyms, then apply a cross-encoder reranker to order the top candidates by relevance.
+4. Prompt Construction: The retrieved chunks are injected into a prompt template instructing the LLM to answer strictly based on the provided context and cite sources.
+5. Output Parsing: Post-processing or structured output schemas (Pydantic or JSON Schema) format the model's answer into predictable data structures for downstream UI or APIs.
+
+---
+
+## 3. Document Loaders in LangChain
+In LangChain, every document loader produces a list of `Document` objects. Each `Document` contains two fields:
+- `page_content`: A string holding the extracted text of the chunk, row, or page.
+- `metadata`: A dictionary containing attributes such as `{"source": "path/to/file.pdf", "page": 0}`.
+
+Choosing the right loader depends on the file type and downstream task:
+- `TextLoader`: Reads plain-text files (`.txt`, `.md`, `.log`) into a single `Document`. Ideal for notes, transcripts, and technical documentation.
+- `CSVLoader`: Reads tabular `.csv` files and converts each row into its own `Document`, making every record independently searchable while storing row indices in metadata.
+- `PyPDFLoader` / `PDFPlumberLoader`: Parses `.pdf` files page by page, populating `metadata["page"]` so citations can link users back to the exact page number.
+- `DirectoryLoader`: Recursively scans a folder and applies an appropriate loader (via `glob` patterns and `loader_cls`) across dozens or hundreds of files in one call.
+
+For large datasets, loaders also support `.lazy_load()`, which yields `Document` objects one at a time as a generator instead of loading an entire directory into RAM at once.
+
+---
+
+## 4. Chunking Strategies Compared
+Selecting a chunking strategy strongly affects retrieval accuracy:
+- Fixed-Size Character Splitting: Fast and predictable, though it can slice mid-word or mid-sentence if separators are ignored.
+- Recursive Character Splitting: Tries splitting along natural boundaries in priority order—first double newlines (`\n\n`), then single newlines (`\n`), then spaces, and finally characters—preserving paragraphs whenever possible.
+- Markdown / HTML Header Splitting: Splits along headings (`#`, `##`, `###`) and attaches section headers as metadata so downstream answers keep hierarchical context.
+- Semantic Chunking: Computes embeddings for consecutive sentences and inserts a split wherever semantic similarity drops sharply, grouping topically cohesive sentences together.
+
+---
+
+## 5. Evaluating RAG Systems
+Guessing whether a RAG pipeline "feels good" breaks down quickly as datasets grow. Teams typically track four core metrics:
+1. Context Precision: What fraction of the retrieved chunks are actually relevant to the user's question?
+2. Context Recall: Did the retriever surface all key facts needed to answer the question completely?
+3. Faithfulness (Groundedness): Is every claim in the generated response directly supported by the retrieved context, without unsupported extrapolation?
+4. Answer Relevance: Does the final response directly address the user's original intent?
+
+Maintaining a curated evaluation set of 50 to 200 representative questions with reference answers allows teams to measure regressions whenever prompts, chunk sizes, embedding models, or LLMs are updated.
+
+---
+
+## 6. Operational Best Practices
+- Pin Embedding Versions: Changing the embedding model requires re-indexing all documents; query and document vectors must come from the same model space.
+- Attach Rich Metadata: Filter by `department`, `region`, `year`, or `access_role` before vector similarity search to reduce noise and enforce permissions.
+- Use Fallbacks and Rate-Limit Handling: Wrap model calls with retries, exponential backoff, and fallback models so temporary provider throttling does not break user requests.
+- Monitor Token Usage and Latency: Track prompt tokens, completion tokens, and end-to-end latency per trace using observability tools like LangSmith or OpenTelemetry.
+- Keep Human-in-the-Loop Feedback: Log thumbs-up/down ratings alongside retrieved chunk IDs to identify knowledge gaps in the source documents.

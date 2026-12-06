@@ -1,0 +1,181 @@
+order_id,customer_name,city,category,product,quantity,unit_price_usd,total_usd,order_date,payment_method,delivery_status,customer_rating,review_note
+ORD-10001,Aditya Gupta,Gurugram,Electronics,4K USB-C Monitor 27-inch,1,329.00,329.00,2026-05-25,Credit Card,Delivered,5,Excellent build quality and fast delivery.
+ORD-10002,Priya Nair,Kochi,Home Office,Acoustic Desk Pad,1,24.00,24.00,2026-11-03,Net Banking,Delivered,5,Excellent build quality and fast delivery.
+ORD-10003,Ananya Iyer,Chennai,Electronics,Portable SSD 1TB,1,109.00,109.00,2026-10-19,Credit Card,Returned,2,Had minor issues out of the box; contacted support.
+ORD-10004,Aditya Gupta,Gurugram,Audio,Bluetooth Smart Speaker,4,79.00,316.00,2026-04-27,Net Banking,Processing,5,Excellent build quality and fast delivery.
+ORD-10005,Pooja Krishnan,Coimbatore,Electronics,Wireless Noise-Canceling Headphones,2,149.99,299.98,2026-08-09,Debit Card,Delivered,5,Excellent build quality and fast delivery.
+ORD-10006,Rahul Deshmukh,Nagpur,Accessories,USB-C Multiport Hub,1,39.99,39.99,2026-02-21,Net Banking,Delivered,5,Excellent build quality and fast delivery.
+ORD-10007,Sneha Kulkarni,Mumbai,Home Office,LED Desk Lamp with Dimmer,3,34.50,103.50,2026-01-27,Net Banking,Processing,5,Excellent build quality and fast delivery.
+ORD-10008,Arjun Malhotra,Noida,Accessories,Ergonomic Laptop Stand,1,45.00,45.00,2026-10-14,Debit Card,Returned,2,Had minor issues out of the box; contacted support.
+ORD-10009,Divya Patel,Ahmedabad,Accessories,USB-C Multiport Hub,2,39.99,79.98,2026-02-09,UPI,Returned,2,Had minor issues out of the box; contacted support.
+ORD-10010,Ananya Iyer,Chennai,Audio,USB Condenser Microphone,3,119.00,357.00,2026-02-14,Credit Card,Delivered,5,Excellent build quality and fast delivery.
+ORD-10011,Meera Joshi,Delhi,Home Office,Acoustic Desk Pad,3,24.00,72.00,2026-03-29,Debit Card,Delivered,5,Excellent build quality and fast delivery.
+ORD-10012,Vikram Reddy,Hyderabad,Audio,Bluetooth Smart Speaker,1,79.00,79.00,2026-11-12,Credit Card,Processing,4,"Works very well, packaging could be slightly better."
+ORD-10013,Rohan Verma,Pune,Accessories,Braided Fast-Charge Cable 2m,4,14.99,59.96,2026-05-23,Wallet,Delivered,4,"Works very well, packaging could be slightly better."
+ORD-10014,Pooja Krishnan,Coimbatore,Audio,USB Condenser Microphone,1,119.00,119.00,2026-05-02,UPI,Delivered,5,Excellent build quality and fast delivery.
+ORD-10015,Priya Nair,Kochi,Electronics,Portable SSD 1TB,3,109.00,327.00,2026-04-23,Net Banking,Shipped,3,"Decent product for the price, average delivery speed."
+ORD-10016,Aditya Gupta,Gurugram,Accessories,Braided Fast-Charge Cable 2m,2,14.99,29.98,2026-05-20,Credit Card,Delivered,4,"Works very well, packaging could be slightly better."
+ORD-10017,Siddharth Menon,Bengaluru,Electronics,Smartwatch Fitness Pro,4,199.00,796.00,2026-10-30,Net Banking,Delivered,5,Excellent build quality and fast delivery.
+ORD-10018,Rohan Verma,Pune,Home Office,Adjustable Mesh Desk Chair,4,249.00,996.00,2026-02-20,UPI,Delivered,5,Excellent build quality and fast delivery.
+ORD-10019,Rohan Verma,Pune,Audio,USB Condenser Microphone,4,119.00,476.00,2026-11-06,UPI,Shipped,5,Excellent build quality and fast delivery.
+ORD-10020,Meera Joshi,Delhi,Home Office,Adjustable Mesh Desk Chair,3,249.00,747.00,2026-10-15,UPI,Returned,2,Had minor issues out of the box; contacted support.
+ORD-10021,Neha Kapoor,Chandigarh,Electronics,4K USB-C Monitor 27-inch,3,329.00,987.00,2026-06-28,UPI,Delivered,5,Excellent build quality and fast delivery.
+ORD-10022,Meera Joshi,Delhi,Electronics,Wireless Noise-Canceling Headphones,3,149.99,449.97,2026-09-18,Credit Card,Processing,2,Had minor issues out of the box; contacted support.
+ORD-10023,Pooja Krishnan,Coimbatore,Home Office,Acoustic Desk Pad,3,24.00,72.00,2026-09-21,Wallet,Delivered,5,Excellent build quality and fast delivery.
+ORD-10024,Rahul Deshmukh,Nagpur,Electronics,Mechanical Keyboard RGB,1,89.50,89.50,2026-11-07,Debit Card,Shipped,5,Excellent build quality and fast delivery.
+ORD-10025,Arjun Malhotra,Noida,Accessories,USB-C Multiport Hub,3,39.99,119.97,2026-05-07,UPI,Delivered,3,"Decent product for the price, average delivery speed."
+ORD-10026,Priya Nair,Kochi,Electronics,4K USB-C Monitor 27-inch,4,329.00,1316.00,2026-02-09,Wallet,Delivered,5,Excellent build quality and fast delivery.
+ORD-10027,Meera Joshi,Delhi,Home Office,Adjustable Mesh Desk Chair,2,249.00,498.00,2026-05-20,Wallet,Processing,5,Excellent build quality and fast delivery.
+ORD-10028,Ananya Iyer,Chennai,Home Office,Adjustable Mesh Desk Chair,2,249.00,498.00,2026-06-13,Net Banking,Returned,2,Had minor issues out of the box; contacted support.
+ORD-10029,Aditya Gupta,Gurugram,Accessories,USB-C Multiport Hub,4,39.99,159.96,2026-09-26,Net Banking,Delivered,5,Excellent build quality and fast delivery.
+ORD-10030,Priya Nair,Kochi,Accessories,USB-C Multiport Hub,1,39.99,39.99,2026-11-02,Wallet,Delivered,4,"Works very well, packaging could be slightly better."
+ORD-10031,Aarav Sharma,Bengaluru,Electronics,4K USB-C Monitor 27-inch,1,329.00,329.00,2026-05-02,UPI,Delivered,3,"Decent product for the price, average delivery speed."
+ORD-10032,Priya Nair,Kochi,Home Office,Adjustable Mesh Desk Chair,2,249.00,498.00,2026-05-27,Net Banking,Delivered,4,"Works very well, packaging could be slightly better."
+ORD-10033,Neha Kapoor,Chandigarh,Home Office,LED Desk Lamp with Dimmer,4,34.50,138.00,2026-05-09,Net Banking,Shipped,5,Excellent build quality and fast delivery.
+ORD-10034,Priya Nair,Kochi,Home Office,Acoustic Desk Pad,4,24.00,96.00,2026-07-05,Net Banking,Shipped,4,"Works very well, packaging could be slightly better."
+ORD-10035,Neha Kapoor,Chandigarh,Electronics,Wireless Noise-Canceling Headphones,1,149.99,149.99,2026-02-05,Net Banking,Returned,2,Had minor issues out of the box; contacted support.
+ORD-10036,Sneha Kulkarni,Mumbai,Audio,USB Condenser Microphone,1,119.00,119.00,2026-05-12,Credit Card,Delivered,4,"Works very well, packaging could be slightly better."
+ORD-10037,Rohan Verma,Pune,Accessories,Ergonomic Laptop Stand,2,45.00,90.00,2026-05-27,Net Banking,Delivered,3,"Decent product for the price, average delivery speed."
+ORD-10038,Priya Nair,Kochi,Accessories,Braided Fast-Charge Cable 2m,1,14.99,14.99,2026-01-30,Wallet,Delivered,2,Had minor issues out of the box; contacted support.
+ORD-10039,Arjun Malhotra,Noida,Audio,USB Condenser Microphone,2,119.00,238.00,2026-03-31,Net Banking,Shipped,4,"Works very well, packaging could be slightly better."
+ORD-10040,Pooja Krishnan,Coimbatore,Accessories,Ergonomic Laptop Stand,1,45.00,45.00,2026-03-30,Net Banking,Delivered,1,Item arrived damaged and return took too long.
+ORD-10041,Vikram Reddy,Hyderabad,Audio,USB Condenser Microphone,4,119.00,476.00,2026-05-31,Net Banking,Returned,2,Had minor issues out of the box; contacted support.
+ORD-10042,Neha Kapoor,Chandigarh,Audio,USB Condenser Microphone,4,119.00,476.00,2026-03-25,Credit Card,Delivered,5,Excellent build quality and fast delivery.
+ORD-10043,Aarav Sharma,Bengaluru,Home Office,LED Desk Lamp with Dimmer,1,34.50,34.50,2026-06-14,UPI,Delivered,4,"Works very well, packaging could be slightly better."
+ORD-10044,Siddharth Menon,Bengaluru,Home Office,Adjustable Mesh Desk Chair,2,249.00,498.00,2026-02-03,Wallet,Delivered,3,"Decent product for the price, average delivery speed."
+ORD-10045,Priya Nair,Kochi,Home Office,LED Desk Lamp with Dimmer,1,34.50,34.50,2026-05-05,Net Banking,Delivered,2,Had minor issues out of the box; contacted support.
+ORD-10046,Divya Patel,Ahmedabad,Electronics,Portable SSD 1TB,1,109.00,109.00,2026-11-18,UPI,Shipped,4,"Works very well, packaging could be slightly better."
+ORD-10047,Divya Patel,Ahmedabad,Home Office,Adjustable Mesh Desk Chair,3,249.00,747.00,2026-05-18,Credit Card,Returned,2,Had minor issues out of the box; contacted support.
+ORD-10048,Neha Kapoor,Chandigarh,Accessories,USB-C Multiport Hub,2,39.99,79.98,2026-05-20,Net Banking,Delivered,4,"Works very well, packaging could be slightly better."
+ORD-10049,Vikram Reddy,Hyderabad,Accessories,Braided Fast-Charge Cable 2m,3,14.99,44.97,2026-02-11,UPI,Shipped,4,"Works very well, packaging could be slightly better."
+ORD-10050,Divya Patel,Ahmedabad,Electronics,4K USB-C Monitor 27-inch,1,329.00,329.00,2026-10-07,Credit Card,Processing,5,Excellent build quality and fast delivery.
+ORD-10051,Arjun Malhotra,Noida,Accessories,USB-C Multiport Hub,1,39.99,39.99,2026-05-10,Debit Card,Delivered,5,Excellent build quality and fast delivery.
+ORD-10052,Pooja Krishnan,Coimbatore,Home Office,Adjustable Mesh Desk Chair,3,249.00,747.00,2026-11-14,Wallet,Delivered,4,"Works very well, packaging could be slightly better."
+ORD-10053,Siddharth Menon,Bengaluru,Electronics,Smartwatch Fitness Pro,1,199.00,199.00,2026-03-14,Debit Card,Delivered,3,"Decent product for the price, average delivery speed."
+ORD-10054,Neha Kapoor,Chandigarh,Home Office,Adjustable Mesh Desk Chair,2,249.00,498.00,2026-05-24,Debit Card,Processing,5,Excellent build quality and fast delivery.
+ORD-10055,Sneha Kulkarni,Mumbai,Electronics,Portable SSD 1TB,3,109.00,327.00,2026-09-20,Net Banking,Delivered,3,"Decent product for the price, average delivery speed."
+ORD-10056,Pooja Krishnan,Coimbatore,Electronics,Wireless Noise-Canceling Headphones,1,149.99,149.99,2026-08-09,Debit Card,Delivered,5,Excellent build quality and fast delivery.
+ORD-10057,Rahul Deshmukh,Nagpur,Electronics,Mechanical Keyboard RGB,3,89.50,268.50,2026-03-28,Net Banking,Processing,4,"Works very well, packaging could be slightly better."
+ORD-10058,Siddharth Menon,Bengaluru,Electronics,Wireless Noise-Canceling Headphones,1,149.99,149.99,2026-02-12,Credit Card,Processing,5,Excellent build quality and fast delivery.
+ORD-10059,Sneha Kulkarni,Mumbai,Home Office,LED Desk Lamp with Dimmer,2,34.50,69.00,2026-08-13,Credit Card,Delivered,5,Excellent build quality and fast delivery.
+ORD-10060,Arjun Malhotra,Noida,Audio,USB Condenser Microphone,1,119.00,119.00,2026-07-07,Credit Card,Returned,2,Had minor issues out of the box; contacted support.
+ORD-10061,Ananya Iyer,Chennai,Home Office,Acoustic Desk Pad,1,24.00,24.00,2026-07-05,Wallet,Shipped,1,Item arrived damaged and return took too long.
+ORD-10062,Neha Kapoor,Chandigarh,Electronics,Mechanical Keyboard RGB,2,89.50,179.00,2026-03-29,Credit Card,Shipped,5,Excellent build quality and fast delivery.
+ORD-10063,Neha Kapoor,Chandigarh,Accessories,USB-C Multiport Hub,4,39.99,159.96,2026-05-12,Debit Card,Delivered,3,"Decent product for the price, average delivery speed."
+ORD-10064,Priya Nair,Kochi,Accessories,Ergonomic Laptop Stand,1,45.00,45.00,2026-09-02,Credit Card,Delivered,3,"Decent product for the price, average delivery speed."
+ORD-10065,Meera Joshi,Delhi,Accessories,USB-C Multiport Hub,3,39.99,119.97,2026-05-01,Credit Card,Delivered,4,"Works very well, packaging could be slightly better."
+ORD-10066,Karthik Rao,Hyderabad,Accessories,USB-C Multiport Hub,3,39.99,119.97,2026-02-09,Debit Card,Delivered,4,"Works very well, packaging could be slightly better."
+ORD-10067,Karthik Rao,Hyderabad,Home Office,Acoustic Desk Pad,3,24.00,72.00,2026-01-19,UPI,Delivered,5,Excellent build quality and fast delivery.
+ORD-10068,Vikram Reddy,Hyderabad,Electronics,Wireless Noise-Canceling Headphones,1,149.99,149.99,2026-11-06,Net Banking,Delivered,4,"Works very well, packaging could be slightly better."
+ORD-10069,Sneha Kulkarni,Mumbai,Accessories,Ergonomic Laptop Stand,1,45.00,45.00,2026-07-21,Wallet,Delivered,5,Excellent build quality and fast delivery.
+ORD-10070,Neha Kapoor,Chandigarh,Accessories,Ergonomic Laptop Stand,1,45.00,45.00,2026-09-28,Wallet,Returned,2,Had minor issues out of the box; contacted support.
+ORD-10071,Neha Kapoor,Chandigarh,Audio,Bluetooth Smart Speaker,2,79.00,158.00,2026-07-10,Net Banking,Delivered,2,Had minor issues out of the box; contacted support.
+ORD-10072,Arjun Malhotra,Noida,Accessories,USB-C Multiport Hub,3,39.99,119.97,2026-03-09,Debit Card,Processing,5,Excellent build quality and fast delivery.
+ORD-10073,Karthik Rao,Hyderabad,Accessories,USB-C Multiport Hub,4,39.99,159.96,2026-06-05,Wallet,Delivered,5,Excellent build quality and fast delivery.
+ORD-10074,Aditya Gupta,Gurugram,Accessories,Ergonomic Laptop Stand,2,45.00,90.00,2026-11-16,Wallet,Delivered,5,Excellent build quality and fast delivery.
+ORD-10075,Pooja Krishnan,Coimbatore,Electronics,Wireless Noise-Canceling Headphones,3,149.99,449.97,2026-05-31,Credit Card,Shipped,3,"Decent product for the price, average delivery speed."
+ORD-10076,Divya Patel,Ahmedabad,Home Office,Acoustic Desk Pad,3,24.00,72.00,2026-08-31,Net Banking,Shipped,4,"Works very well, packaging could be slightly better."
+ORD-10077,Siddharth Menon,Bengaluru,Accessories,Braided Fast-Charge Cable 2m,2,14.99,29.98,2026-02-17,Debit Card,Processing,4,"Works very well, packaging could be slightly better."
+ORD-10078,Divya Patel,Ahmedabad,Accessories,USB-C Multiport Hub,1,39.99,39.99,2026-05-05,Debit Card,Delivered,3,"Decent product for the price, average delivery speed."
+ORD-10079,Rohan Verma,Pune,Electronics,Wireless Noise-Canceling Headphones,1,149.99,149.99,2026-05-10,Net Banking,Processing,3,"Decent product for the price, average delivery speed."
+ORD-10080,Priya Nair,Kochi,Accessories,Braided Fast-Charge Cable 2m,4,14.99,59.96,2026-10-26,Credit Card,Returned,2,Had minor issues out of the box; contacted support.
+ORD-10081,Neha Kapoor,Chandigarh,Accessories,Ergonomic Laptop Stand,4,45.00,180.00,2026-07-28,Credit Card,Delivered,4,"Works very well, packaging could be slightly better."
+ORD-10082,Aarav Sharma,Bengaluru,Audio,USB Condenser Microphone,1,119.00,119.00,2026-08-10,Credit Card,Delivered,3,"Decent product for the price, average delivery speed."
+ORD-10083,Neha Kapoor,Chandigarh,Home Office,Adjustable Mesh Desk Chair,4,249.00,996.00,2026-01-30,Wallet,Delivered,2,Had minor issues out of the box; contacted support.
+ORD-10084,Priya Nair,Kochi,Accessories,Braided Fast-Charge Cable 2m,2,14.99,29.98,2026-08-30,Wallet,Processing,4,"Works very well, packaging could be slightly better."
+ORD-10085,Rahul Deshmukh,Nagpur,Accessories,Braided Fast-Charge Cable 2m,4,14.99,59.96,2026-10-12,Net Banking,Delivered,4,"Works very well, packaging could be slightly better."
+ORD-10086,Meera Joshi,Delhi,Accessories,Braided Fast-Charge Cable 2m,3,14.99,44.97,2026-05-11,Debit Card,Processing,4,"Works very well, packaging could be slightly better."
+ORD-10087,Ananya Iyer,Chennai,Electronics,Smartwatch Fitness Pro,4,199.00,796.00,2026-02-13,Debit Card,Delivered,5,Excellent build quality and fast delivery.
+ORD-10088,Sneha Kulkarni,Mumbai,Home Office,Adjustable Mesh Desk Chair,1,249.00,249.00,2026-03-16,Credit Card,Delivered,5,Excellent build quality and fast delivery.
+ORD-10089,Rohan Verma,Pune,Audio,Bluetooth Smart Speaker,2,79.00,158.00,2026-02-06,Net Banking,Shipped,5,Excellent build quality and fast delivery.
+ORD-10090,Meera Joshi,Delhi,Accessories,Ergonomic Laptop Stand,1,45.00,45.00,2026-04-20,Net Banking,Shipped,3,"Decent product for the price, average delivery speed."
+ORD-10091,Divya Patel,Ahmedabad,Audio,Bluetooth Smart Speaker,1,79.00,79.00,2026-10-26,Net Banking,Shipped,5,Excellent build quality and fast delivery.
+ORD-10092,Sneha Kulkarni,Mumbai,Electronics,Smartwatch Fitness Pro,4,199.00,796.00,2026-08-07,Wallet,Returned,2,Had minor issues out of the box; contacted support.
+ORD-10093,Neha Kapoor,Chandigarh,Home Office,Adjustable Mesh Desk Chair,2,249.00,498.00,2026-09-11,Credit Card,Delivered,5,Excellent build quality and fast delivery.
+ORD-10094,Aarav Sharma,Bengaluru,Accessories,Ergonomic Laptop Stand,3,45.00,135.00,2026-07-31,Credit Card,Shipped,2,Had minor issues out of the box; contacted support.
+ORD-10095,Divya Patel,Ahmedabad,Home Office,Adjustable Mesh Desk Chair,1,249.00,249.00,2026-07-25,Wallet,Processing,4,"Works very well, packaging could be slightly better."
+ORD-10096,Priya Nair,Kochi,Home Office,Acoustic Desk Pad,4,24.00,96.00,2026-03-15,Net Banking,Delivered,5,Excellent build quality and fast delivery.
+ORD-10097,Karthik Rao,Hyderabad,Accessories,USB-C Multiport Hub,2,39.99,79.98,2026-08-25,Debit Card,Delivered,4,"Works very well, packaging could be slightly better."
+ORD-10098,Karthik Rao,Hyderabad,Electronics,Smartwatch Fitness Pro,4,199.00,796.00,2026-05-14,UPI,Shipped,5,Excellent build quality and fast delivery.
+ORD-10099,Siddharth Menon,Bengaluru,Electronics,Wireless Noise-Canceling Headphones,3,149.99,449.97,2026-04-29,UPI,Returned,2,Had minor issues out of the box; contacted support.
+ORD-10100,Aarav Sharma,Bengaluru,Audio,USB Condenser Microphone,1,119.00,119.00,2026-05-11,Credit Card,Delivered,4,"Works very well, packaging could be slightly better."
+ORD-10101,Ananya Iyer,Chennai,Electronics,Mechanical Keyboard RGB,4,89.50,358.00,2026-03-04,Wallet,Delivered,4,"Works very well, packaging could be slightly better."
+ORD-10102,Vikram Reddy,Hyderabad,Audio,USB Condenser Microphone,3,119.00,357.00,2026-03-31,Wallet,Processing,2,Had minor issues out of the box; contacted support.
+ORD-10103,Neha Kapoor,Chandigarh,Electronics,4K USB-C Monitor 27-inch,2,329.00,658.00,2026-06-13,UPI,Processing,5,Excellent build quality and fast delivery.
+ORD-10104,Vikram Reddy,Hyderabad,Home Office,LED Desk Lamp with Dimmer,4,34.50,138.00,2026-07-27,Credit Card,Delivered,4,"Works very well, packaging could be slightly better."
+ORD-10105,Pooja Krishnan,Coimbatore,Home Office,Acoustic Desk Pad,2,24.00,48.00,2026-02-26,Debit Card,Returned,2,Had minor issues out of the box; contacted support.
+ORD-10106,Divya Patel,Ahmedabad,Audio,USB Condenser Microphone,1,119.00,119.00,2026-10-21,UPI,Delivered,4,"Works very well, packaging could be slightly better."
+ORD-10107,Aditya Gupta,Gurugram,Accessories,USB-C Multiport Hub,1,39.99,39.99,2026-09-21,Debit Card,Delivered,3,"Decent product for the price, average delivery speed."
+ORD-10108,Pooja Krishnan,Coimbatore,Accessories,Braided Fast-Charge Cable 2m,1,14.99,14.99,2026-08-14,Debit Card,Returned,2,Had minor issues out of the box; contacted support.
+ORD-10109,Arjun Malhotra,Noida,Accessories,Braided Fast-Charge Cable 2m,2,14.99,29.98,2026-08-15,Credit Card,Returned,2,Had minor issues out of the box; contacted support.
+ORD-10110,Siddharth Menon,Bengaluru,Home Office,Acoustic Desk Pad,3,24.00,72.00,2026-11-16,Wallet,Shipped,4,"Works very well, packaging could be slightly better."
+ORD-10111,Pooja Krishnan,Coimbatore,Audio,Bluetooth Smart Speaker,3,79.00,237.00,2026-06-19,Credit Card,Delivered,5,Excellent build quality and fast delivery.
+ORD-10112,Meera Joshi,Delhi,Electronics,Portable SSD 1TB,4,109.00,436.00,2026-10-23,Wallet,Returned,2,Had minor issues out of the box; contacted support.
+ORD-10113,Karthik Rao,Hyderabad,Accessories,USB-C Multiport Hub,1,39.99,39.99,2026-09-15,Debit Card,Delivered,4,"Works very well, packaging could be slightly better."
+ORD-10114,Sneha Kulkarni,Mumbai,Audio,USB Condenser Microphone,3,119.00,357.00,2026-06-28,Debit Card,Processing,4,"Works very well, packaging could be slightly better."
+ORD-10115,Vikram Reddy,Hyderabad,Home Office,Adjustable Mesh Desk Chair,1,249.00,249.00,2026-09-26,Credit Card,Delivered,5,Excellent build quality and fast delivery.
+ORD-10116,Karthik Rao,Hyderabad,Accessories,Braided Fast-Charge Cable 2m,2,14.99,29.98,2026-09-05,Net Banking,Shipped,3,"Decent product for the price, average delivery speed."
+ORD-10117,Priya Nair,Kochi,Electronics,Smartwatch Fitness Pro,2,199.00,398.00,2026-07-31,Credit Card,Delivered,4,"Works very well, packaging could be slightly better."
+ORD-10118,Sneha Kulkarni,Mumbai,Accessories,Braided Fast-Charge Cable 2m,3,14.99,44.97,2026-08-10,Wallet,Delivered,5,Excellent build quality and fast delivery.
+ORD-10119,Meera Joshi,Delhi,Electronics,Smartwatch Fitness Pro,3,199.00,597.00,2026-05-13,Credit Card,Delivered,4,"Works very well, packaging could be slightly better."
+ORD-10120,Sneha Kulkarni,Mumbai,Electronics,4K USB-C Monitor 27-inch,2,329.00,658.00,2026-04-13,Credit Card,Returned,2,Had minor issues out of the box; contacted support.
+ORD-10121,Meera Joshi,Delhi,Electronics,Smartwatch Fitness Pro,3,199.00,597.00,2026-02-25,Credit Card,Delivered,5,Excellent build quality and fast delivery.
+ORD-10122,Rohan Verma,Pune,Electronics,Smartwatch Fitness Pro,1,199.00,199.00,2026-10-05,Credit Card,Delivered,5,Excellent build quality and fast delivery.
+ORD-10123,Aarav Sharma,Bengaluru,Home Office,Adjustable Mesh Desk Chair,3,249.00,747.00,2026-03-10,Net Banking,Delivered,3,"Decent product for the price, average delivery speed."
+ORD-10124,Divya Patel,Ahmedabad,Electronics,Smartwatch Fitness Pro,4,199.00,796.00,2026-09-07,Net Banking,Delivered,5,Excellent build quality and fast delivery.
+ORD-10125,Aarav Sharma,Bengaluru,Electronics,Smartwatch Fitness Pro,4,199.00,796.00,2026-03-04,UPI,Shipped,4,"Works very well, packaging could be slightly better."
+ORD-10126,Divya Patel,Ahmedabad,Home Office,Acoustic Desk Pad,1,24.00,24.00,2026-03-23,Credit Card,Processing,2,Had minor issues out of the box; contacted support.
+ORD-10127,Priya Nair,Kochi,Electronics,Portable SSD 1TB,1,109.00,109.00,2026-10-17,Net Banking,Processing,4,"Works very well, packaging could be slightly better."
+ORD-10128,Divya Patel,Ahmedabad,Electronics,Portable SSD 1TB,4,109.00,436.00,2026-08-23,Net Banking,Delivered,3,"Decent product for the price, average delivery speed."
+ORD-10129,Karthik Rao,Hyderabad,Electronics,Smartwatch Fitness Pro,1,199.00,199.00,2026-11-13,UPI,Delivered,4,"Works very well, packaging could be slightly better."
+ORD-10130,Vikram Reddy,Hyderabad,Home Office,Acoustic Desk Pad,1,24.00,24.00,2026-03-26,Credit Card,Delivered,4,"Works very well, packaging could be slightly better."
+ORD-10131,Rohan Verma,Pune,Electronics,Wireless Noise-Canceling Headphones,4,149.99,599.96,2026-08-23,Wallet,Shipped,5,Excellent build quality and fast delivery.
+ORD-10132,Ananya Iyer,Chennai,Electronics,Smartwatch Fitness Pro,3,199.00,597.00,2026-08-25,UPI,Returned,2,Had minor issues out of the box; contacted support.
+ORD-10133,Ananya Iyer,Chennai,Electronics,Smartwatch Fitness Pro,2,199.00,398.00,2026-08-10,UPI,Processing,5,Excellent build quality and fast delivery.
+ORD-10134,Rohan Verma,Pune,Electronics,Smartwatch Fitness Pro,2,199.00,398.00,2026-02-10,UPI,Delivered,3,"Decent product for the price, average delivery speed."
+ORD-10135,Divya Patel,Ahmedabad,Audio,Bluetooth Smart Speaker,3,79.00,237.00,2026-08-17,UPI,Shipped,4,"Works very well, packaging could be slightly better."
+ORD-10136,Neha Kapoor,Chandigarh,Accessories,Ergonomic Laptop Stand,3,45.00,135.00,2026-09-18,Wallet,Shipped,5,Excellent build quality and fast delivery.
+ORD-10137,Divya Patel,Ahmedabad,Electronics,Wireless Noise-Canceling Headphones,4,149.99,599.96,2026-06-19,Wallet,Delivered,5,Excellent build quality and fast delivery.
+ORD-10138,Ananya Iyer,Chennai,Home Office,Acoustic Desk Pad,1,24.00,24.00,2026-05-22,Wallet,Delivered,4,"Works very well, packaging could be slightly better."
+ORD-10139,Rohan Verma,Pune,Accessories,Braided Fast-Charge Cable 2m,4,14.99,59.96,2026-05-27,Credit Card,Processing,5,Excellent build quality and fast delivery.
+ORD-10140,Pooja Krishnan,Coimbatore,Accessories,Braided Fast-Charge Cable 2m,1,14.99,14.99,2026-09-02,Debit Card,Shipped,5,Excellent build quality and fast delivery.
+ORD-10141,Aditya Gupta,Gurugram,Electronics,4K USB-C Monitor 27-inch,2,329.00,658.00,2026-06-22,Net Banking,Returned,2,Had minor issues out of the box; contacted support.
+ORD-10142,Meera Joshi,Delhi,Electronics,Smartwatch Fitness Pro,4,199.00,796.00,2026-10-13,UPI,Shipped,5,Excellent build quality and fast delivery.
+ORD-10143,Vikram Reddy,Hyderabad,Accessories,USB-C Multiport Hub,1,39.99,39.99,2026-07-30,Wallet,Delivered,4,"Works very well, packaging could be slightly better."
+ORD-10144,Siddharth Menon,Bengaluru,Accessories,Braided Fast-Charge Cable 2m,4,14.99,59.96,2026-02-01,Credit Card,Processing,5,Excellent build quality and fast delivery.
+ORD-10145,Rahul Deshmukh,Nagpur,Accessories,Braided Fast-Charge Cable 2m,4,14.99,59.96,2026-01-31,Credit Card,Delivered,4,"Works very well, packaging could be slightly better."
+ORD-10146,Arjun Malhotra,Noida,Electronics,Smartwatch Fitness Pro,4,199.00,796.00,2026-09-10,UPI,Delivered,1,Item arrived damaged and return took too long.
+ORD-10147,Divya Patel,Ahmedabad,Audio,USB Condenser Microphone,2,119.00,238.00,2026-03-27,Debit Card,Processing,5,Excellent build quality and fast delivery.
+ORD-10148,Karthik Rao,Hyderabad,Electronics,4K USB-C Monitor 27-inch,2,329.00,658.00,2026-03-04,Net Banking,Delivered,4,"Works very well, packaging could be slightly better."
+ORD-10149,Rohan Verma,Pune,Accessories,Braided Fast-Charge Cable 2m,3,14.99,44.97,2026-09-22,Debit Card,Shipped,3,"Decent product for the price, average delivery speed."
+ORD-10150,Meera Joshi,Delhi,Electronics,Portable SSD 1TB,4,109.00,436.00,2026-10-14,Credit Card,Shipped,5,Excellent build quality and fast delivery.
+ORD-10151,Divya Patel,Ahmedabad,Home Office,Adjustable Mesh Desk Chair,2,249.00,498.00,2026-02-09,Debit Card,Shipped,5,Excellent build quality and fast delivery.
+ORD-10152,Rahul Deshmukh,Nagpur,Home Office,Adjustable Mesh Desk Chair,3,249.00,747.00,2026-01-06,Debit Card,Returned,2,Had minor issues out of the box; contacted support.
+ORD-10153,Vikram Reddy,Hyderabad,Home Office,LED Desk Lamp with Dimmer,4,34.50,138.00,2026-03-22,Net Banking,Processing,4,"Works very well, packaging could be slightly better."
+ORD-10154,Sneha Kulkarni,Mumbai,Home Office,Adjustable Mesh Desk Chair,4,249.00,996.00,2026-08-26,Debit Card,Delivered,1,Item arrived damaged and return took too long.
+ORD-10155,Ananya Iyer,Chennai,Home Office,LED Desk Lamp with Dimmer,4,34.50,138.00,2026-05-04,Net Banking,Delivered,5,Excellent build quality and fast delivery.
+ORD-10156,Meera Joshi,Delhi,Audio,Bluetooth Smart Speaker,4,79.00,316.00,2026-07-21,Credit Card,Shipped,2,Had minor issues out of the box; contacted support.
+ORD-10157,Rohan Verma,Pune,Home Office,Adjustable Mesh Desk Chair,3,249.00,747.00,2026-02-25,Net Banking,Delivered,4,"Works very well, packaging could be slightly better."
+ORD-10158,Meera Joshi,Delhi,Electronics,Wireless Noise-Canceling Headphones,2,149.99,299.98,2026-08-02,Credit Card,Delivered,4,"Works very well, packaging could be slightly better."
+ORD-10159,Vikram Reddy,Hyderabad,Accessories,USB-C Multiport Hub,4,39.99,159.96,2026-02-15,Debit Card,Returned,2,Had minor issues out of the box; contacted support.
+ORD-10160,Pooja Krishnan,Coimbatore,Home Office,Adjustable Mesh Desk Chair,4,249.00,996.00,2026-06-16,Net Banking,Processing,5,Excellent build quality and fast delivery.
+ORD-10161,Priya Nair,Kochi,Electronics,Portable SSD 1TB,3,109.00,327.00,2026-05-01,UPI,Shipped,1,Item arrived damaged and return took too long.
+ORD-10162,Rahul Deshmukh,Nagpur,Home Office,Acoustic Desk Pad,1,24.00,24.00,2026-08-20,Credit Card,Returned,2,Had minor issues out of the box; contacted support.
+ORD-10163,Vikram Reddy,Hyderabad,Electronics,Wireless Noise-Canceling Headphones,1,149.99,149.99,2026-06-20,UPI,Delivered,5,Excellent build quality and fast delivery.
+ORD-10164,Karthik Rao,Hyderabad,Electronics,Mechanical Keyboard RGB,2,89.50,179.00,2026-10-03,Net Banking,Processing,4,"Works very well, packaging could be slightly better."
+ORD-10165,Rohan Verma,Pune,Electronics,Mechanical Keyboard RGB,2,89.50,179.00,2026-02-14,Wallet,Shipped,4,"Works very well, packaging could be slightly better."
+ORD-10166,Ananya Iyer,Chennai,Accessories,Braided Fast-Charge Cable 2m,2,14.99,29.98,2026-05-03,Net Banking,Returned,2,Had minor issues out of the box; contacted support.
+ORD-10167,Vikram Reddy,Hyderabad,Accessories,Braided Fast-Charge Cable 2m,3,14.99,44.97,2026-01-09,Net Banking,Delivered,4,"Works very well, packaging could be slightly better."
+ORD-10168,Rohan Verma,Pune,Electronics,4K USB-C Monitor 27-inch,4,329.00,1316.00,2026-06-30,Wallet,Delivered,4,"Works very well, packaging could be slightly better."
+ORD-10169,Karthik Rao,Hyderabad,Audio,Bluetooth Smart Speaker,3,79.00,237.00,2026-08-26,Debit Card,Delivered,1,Item arrived damaged and return took too long.
+ORD-10170,Pooja Krishnan,Coimbatore,Accessories,Braided Fast-Charge Cable 2m,1,14.99,14.99,2026-05-06,Net Banking,Processing,5,Excellent build quality and fast delivery.
+ORD-10171,Vikram Reddy,Hyderabad,Audio,Bluetooth Smart Speaker,3,79.00,237.00,2026-01-16,Net Banking,Delivered,5,Excellent build quality and fast delivery.
+ORD-10172,Pooja Krishnan,Coimbatore,Home Office,Acoustic Desk Pad,1,24.00,24.00,2026-11-11,Net Banking,Delivered,3,"Decent product for the price, average delivery speed."
+ORD-10173,Ananya Iyer,Chennai,Home Office,LED Desk Lamp with Dimmer,3,34.50,103.50,2026-04-27,Credit Card,Processing,5,Excellent build quality and fast delivery.
+ORD-10174,Rahul Deshmukh,Nagpur,Audio,Bluetooth Smart Speaker,2,79.00,158.00,2026-02-23,UPI,Delivered,3,"Decent product for the price, average delivery speed."
+ORD-10175,Aarav Sharma,Bengaluru,Home Office,LED Desk Lamp with Dimmer,3,34.50,103.50,2026-03-13,UPI,Delivered,5,Excellent build quality and fast delivery.
+ORD-10176,Karthik Rao,Hyderabad,Electronics,Mechanical Keyboard RGB,2,89.50,179.00,2026-03-13,Wallet,Delivered,4,"Works very well, packaging could be slightly better."
+ORD-10177,Arjun Malhotra,Noida,Electronics,Smartwatch Fitness Pro,2,199.00,398.00,2026-05-16,Net Banking,Delivered,4,"Works very well, packaging could be slightly better."
+ORD-10178,Sneha Kulkarni,Mumbai,Audio,USB Condenser Microphone,1,119.00,119.00,2026-09-01,UPI,Delivered,4,"Works very well, packaging could be slightly better."
+ORD-10179,Ananya Iyer,Chennai,Home Office,Acoustic Desk Pad,4,24.00,96.00,2026-10-17,Debit Card,Delivered,3,"Decent product for the price, average delivery speed."
+ORD-10180,Aarav Sharma,Bengaluru,Electronics,Smartwatch Fitness Pro,1,199.00,199.00,2026-08-25,Debit Card,Returned,2,Had minor issues out of the box; contacted support.
