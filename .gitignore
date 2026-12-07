@@ -13,7 +13,9 @@ wheels/
 .env
 
 #DB files
-sqlite.db
+*.db
+*.sqlite3
 
 #chroma db files
 Documents/my_basic_rag
+Documents/all_docs_rag
